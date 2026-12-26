@@ -1,0 +1,53 @@
+---
+name: ui-design-system
+description: Select an official or brand design system, generate a project DESIGN.md with unified Design Tokens, eliminate generic AI slop styling, and verify visual quality in a real browser. Use whenever creating a new web/app UI, establishing design foundations, or redesigning an existing interface.
+---
+
+# UI Design System Skill
+
+Use this skill to replace ad-hoc styling and "AI slop" (purple gradients, random emojis, inconsistent spacing) with a strict, professional design system.
+
+## Step 1: Select the Right Design Foundation
+
+Match the project type to an official design system pairing (do NOT mix conflicting systems):
+
+| Project Type | Recommended Pairing | Focus |
+| :--- | :--- | :--- |
+| Personal site, consumer app, mobile-first | **Apple HIG** + **Material Design 3** | Generous whitespace, tactile clarity, responsive canonical layouts |
+| SaaS dashboard, admin panel, data-heavy app | **IBM Carbon** + **Ant Design** | 2px–64px precision spacing scale, 24-column grid, high information density |
+| Productivity tool, collaboration workspace | **Microsoft Fluent 2** + **Atlassian Design** | 4px base grid, cross-page spacing consistency, clear surface hierarchy |
+| Brand-led / editorial / distinctive aesthetic | **Stringers 300+ Brand Gallery** (`https://stringers.io/brands/`) | Extract exact color proportions, typography pairing, and visual tone |
+
+Official references:
+- Apple HIG: `https://developer.apple.com/design/human-interface-guidelines/`
+- Google Material Design 3: `https://m3.material.io/`
+- Microsoft Fluent 2: `https://fluent2.microsoft.design/`
+- IBM Carbon: `https://carbondesignsystem.com/`
+- Atlassian Design: `https://atlassian.design/`
+- Ant Design: `https://ant.design/`
+
+## Step 2: Establish `DESIGN.md` & Unified Design Tokens
+
+Before writing or editing UI components:
+1. Check if `DESIGN.md` exists at the project root. If not, create one from `templates/DESIGN.template.md`.
+2. Lock down six mandatory rule sets:
+   - **Grid & Layout**: Column count (12 or 24), max container width, gutter sizes.
+   - **Spacing Scale**: Strict 4px/8px progression (e.g., `4, 8, 12, 16, 24, 32, 48, 64`). Never invent arbitrary pixel gaps.
+   - **Typography Hierarchy**: Display, H1–H3, Body, Caption, Monospace/Tabular numbers (`font-variant-numeric: tabular-nums`).
+   - **Color System**: Neutral studio surfaces (zero muddy blue-tint slop), semantic text hierarchy, and **one hero accent** unless brand specs dictate otherwise.
+   - **Concentric Geometry**: Inner element border radius MUST follow `R_inner = max(0, R_outer - padding)`.
+   - **Responsive Breakpoints**: Explicit mobile, tablet, and desktop adaptation rules.
+
+## Step 3: Strict Anti-Slop Rules
+
+- Replace decorative emojis in UI chrome with consistent vector icons (`Lucide`).
+- Avoid unrequested neon/purple gradients, glowing borders on every card, and nested rounded-box soup.
+- Keep business logic intact when redesigning existing screens; focus edits on typography hierarchy, spacing, color discipline, and alignment.
+
+## Step 4: Mandatory Visual Verification
+
+After implementing or modifying any page:
+1. Render the actual page in a real browser (via Playwright or built-in browser).
+2. Capture and inspect both **desktop** and **mobile** viewports.
+3. Check: grid alignment, whitespace rhythm, visual hierarchy, color contrast (`axe-core` / WCAG AA), and overflow/clipping.
+4. Fix any visual defects automatically before presenting the result.

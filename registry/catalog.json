@@ -1,0 +1,87 @@
+{
+  "name": "ai-ui-motion-kit",
+  "version": "1.0.0",
+  "description": "Machine-readable registry of design systems, AI UI/motion skills, open-source component libraries, production edge-case utilities, workbenches, and UI motion terminology.",
+  "design_systems": [
+    { "name": "Apple Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/", "best_for": ["personal-site", "consumer-app", "mobile-first"] },
+    { "name": "Google Material Design 3", "url": "https://m3.material.io/", "best_for": ["responsive", "cross-device", "mobile-first"] },
+    { "name": "Microsoft Fluent 2", "url": "https://fluent2.microsoft.design/", "best_for": ["productivity", "desktop", "collaboration"] },
+    { "name": "IBM Carbon Design System", "url": "https://carbondesignsystem.com/", "best_for": ["enterprise", "data-dense", "saas-dashboard"] },
+    { "name": "Atlassian Design System", "url": "https://atlassian.design/", "best_for": ["complex-apps", "team-collaboration", "multi-page"] },
+    { "name": "Ant Design", "url": "https://ant.design/", "best_for": ["admin-panel", "saas-dashboard", "24-col-grid"] },
+    { "name": "Stringers 300+ Brand Design Gallery", "url": "https://stringers.io/brands/", "repo": "https://github.com/komako-workshop/stringers", "best_for": ["brand-aesthetics", "design-md", "color-typography"] }
+  ],
+  "ai_skills": [
+    { "name": "UI UX Pro Max", "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill", "focus": "Industry-specific color, typography, and layout design system generation" },
+    { "name": "Taste Skill", "url": "https://github.com/Leonxlnx/taste-skill", "focus": "Anti-template editorial typography, layout, and visual taste constraints" },
+    { "name": "Impeccable", "url": "https://github.com/pbakaus/impeccable", "focus": "62 built-in UI quality audit rules for self-review and polish" },
+    { "name": "Emil Kowalski Skills", "url": "https://github.com/emilkowalski/skills", "focus": "Micro-interaction curves, timing, and tactile UI engineering craft" },
+    { "name": "D3 Motion & Grid Bento Skills", "url": "https://heyyashd-skills.pages.dev", "focus": "Physics-based spring UI motion, interactive widgets, and deterministic 60/120fps renderAt(t) export" }
+  ],
+  "foundation_libraries": [
+    { "name": "shadcn/ui", "url": "https://github.com/shadcn-ui/ui", "tags": ["components", "react", "copy-paste"] },
+    { "name": "Tailwind CSS", "url": "https://github.com/tailwindlabs/tailwindcss", "tags": ["styling", "layout", "responsive"] },
+    { "name": "Radix UI", "url": "https://github.com/radix-ui/primitives", "tags": ["primitives", "a11y", "headless"] },
+    { "name": "Lucide", "url": "https://github.com/lucide-icons/lucide", "tags": ["icons", "svg", "anti-emoji"] },
+    { "name": "Fontsource", "url": "https://github.com/fontsource/fontsource", "tags": ["fonts", "typography", "self-hosted"] },
+    { "name": "Penpot", "url": "https://github.com/penpot/penpot", "tags": ["prototyping", "design-tokens", "open-source"] }
+  ],
+  "motion_and_visual_libraries": [
+    { "name": "Motion", "url": "https://github.com/motiondivision/motion", "tags": ["springs", "layout-animation", "scroll"] },
+    { "name": "Magic UI", "url": "https://magicui.design", "repo": "https://github.com/magicuidesign/magicui", "tags": ["landing-page", "saas", "hero"] },
+    { "name": "React Bits", "url": "https://reactbits.dev", "tags": ["visual-impact", "particles", "3d-cards", "liquid"] },
+    { "name": "Aceternity UI", "url": "https://ui.aceternity.com", "tags": ["tech-hero", "glow", "showcase"] },
+    { "name": "Motion Primitives", "url": "https://motion-primitives.com", "tags": ["micro-interactions", "transitions", "text"] },
+    { "name": "Animate UI", "url": "https://animate-ui.com", "tags": ["animated-components", "dashboard", "utility"] },
+    { "name": "Cult UI", "url": "https://cult-ui.com", "tags": ["creative-interactions", "anti-template"] },
+    { "name": "NumberFlow", "url": "https://github.com/barvian/number-flow", "tags": ["odometer", "rolling-numbers", "tabular-nums"] }
+  ],
+  "interactive_controls": [
+    { "name": "Sonner", "url": "https://github.com/emilkowalski/sonner", "need": "toast" },
+    { "name": "cmdk", "url": "https://github.com/dip/cmdk", "need": "command-palette" },
+    { "name": "Input OTP", "url": "https://github.com/guilhermerodz/input-otp", "need": "otp-input" },
+    { "name": "Embla Carousel", "url": "https://github.com/davidjerleke/embla-carousel", "need": "carousel" },
+    { "name": "dnd kit", "url": "https://github.com/clauderic/dnd-kit", "need": "drag-and-drop" },
+    { "name": "DayPicker", "url": "https://github.com/gpbl/react-day-picker", "need": "date-picker" },
+    { "name": "React Dropzone", "url": "https://github.com/react-dropzone/react-dropzone", "need": "file-dropzone" },
+    { "name": "TanStack Table", "url": "https://github.com/TanStack/table", "need": "data-table" },
+    { "name": "Floating UI", "url": "https://github.com/floating-ui/floating-ui", "need": "popover-positioning" },
+    { "name": "Recharts", "url": "https://github.com/recharts/recharts", "need": "charts" }
+  ],
+  "production_edge_cases": [
+    { "name": "ThumbHash", "url": "https://github.com/evanw/thumbhash", "need": "image-placeholder" },
+    { "name": "react-hot-toast", "url": "https://github.com/timolins/react-hot-toast", "need": "save-toast" },
+    { "name": "TanStack Query", "url": "https://github.com/TanStack/query", "need": "offline-retry-cache" },
+    { "name": "Uppy", "url": "https://github.com/transloadit/uppy", "need": "resumable-upload" },
+    { "name": "react-error-boundary", "url": "https://github.com/bvaughn/react-error-boundary", "need": "error-fallback" },
+    { "name": "Fuse.js", "url": "https://github.com/krisk/Fuse", "need": "fuzzy-search" },
+    { "name": "Zod", "url": "https://github.com/colinhacks/zod", "need": "form-validation" },
+    { "name": "Zundo", "url": "https://github.com/charkour/zundo", "need": "undo-redo" },
+    { "name": "react-idle-timer", "url": "https://github.com/SupremeTechnopriest/react-idle-timer", "need": "idle-timeout" },
+    { "name": "Boring Avatars", "url": "https://github.com/boringdesigners/boring-avatars", "need": "default-avatars" }
+  ],
+  "workbenches_and_galleries": [
+    { "name": "Screenbench Studio", "url": "https://screenbench.dev/studio/", "focus": "One-click copy high-aesthetic UI for Agent replication" },
+    { "name": "Mose.lol", "url": "https://mose.lol/", "focus": "96 free components with one-click Copy AI Prompt" },
+    { "name": "Stringers Brands", "url": "https://stringers.io/brands/", "focus": "300 brand design languages with color/font rules and AI instructions" }
+  ],
+  "qa_and_preview": [
+    { "name": "Storybook", "url": "https://github.com/storybookjs/storybook", "focus": "Isolated component state preview" },
+    { "name": "axe-core", "url": "https://github.com/dequelabs/axe-core", "focus": "Automated WCAG accessibility and contrast audit" },
+    { "name": "Playwright", "url": "https://github.com/microsoft/playwright", "focus": "Real-browser interaction testing and visual screenshot QA" }
+  ],
+  "motion_vocabulary": [
+    "Gooey Effect",
+    "Shared Layout Transition / Morphing",
+    "Magnetic Button",
+    "Odometer / Rolling Counter",
+    "Staggered Cascade",
+    "Spotlight / Border Beam",
+    "3D Perspective Tilt",
+    "Kinetic Split-Text Reveal",
+    "Scroll-Linked Parallax / Scrub",
+    "Crossfade State Swap",
+    "Skeleton Shimmer",
+    "Spring Tactile Press"
+  ]
+}
