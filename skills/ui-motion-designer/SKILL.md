@@ -20,7 +20,7 @@ Motion is not decoration sprinkled on at the end—it is **physics, geometry, an
    When a button or label transitions (e.g., `"Monthly"` -> `"Lifetime"`, `"Claim"` -> `"Claimed"`), NEVER swap text abruptly at 50% progress. Layer both states in the same layout slot and **crossfade opacity** (optionally with subtle vertical/scale shift or blur dissolve).
 
 3. **Fix Geometry & Numbers Before Animating a Pixel**
-   - Enforce **concentric radii**: `innerRadius = max(0, outerRadius - padding)`.
+   - Enforce **concentric radii** (`innerRadius = max(0, outerRadius - padding)`) and prefer **continuous curvature (superellipse / `style: .continuous`)** so glass refraction and edge silhouettes flow without curvature jumps.
    - Enforce **tabular figures** (`font-variant-numeric: tabular-nums`) or rolling odometers (`NumberFlow`) on all counters/timers so digits never jitter horizontally.
    - Maintain neutral studio surfaces with one clear hero accent.
 
@@ -37,6 +37,12 @@ Motion is not decoration sprinkled on at the end—it is **physics, geometry, an
    - Drive every visual state from pure math `f(t)` rather than `setTimeout` / accumulated `requestAnimationFrame` drift.
    - Expose a deterministic hook `window.d3Motion = { renderAt(t) { ... } }`.
    - **Out-of-order scrubbing test**: Jump straight to `t = 3.2s`, then back to `t = 0.4s`. Both frames MUST render identically every single time.
+
+6. **Three-Phase Liquid Morph for Large Container Transitions**
+   When a single vessel/card/island changes size or shape significantly (e.g., notch -> floating pill, detail view -> sub-page):
+   - Treat both states as **one continuous body of glass/liquid** rather than two unrelated modals.
+   - Strictly sequence: **(1) Hide/fade old inner content first** -> **(2) Morph the outer vessel & move the focal anchor** (prevents ugly mid-morph text squishing/reflow) -> **(3) Reveal new content cleanly**.
+   - On `prefers-reduced-motion: reduce`, skip spatial travel and crossfade directly.
 
 ## Motion Vocabulary Translation
 

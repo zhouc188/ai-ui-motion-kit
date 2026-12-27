@@ -5,7 +5,7 @@
 ## Entry & Protocol
 - [README.md](README.md): Project overview, structure, and quick-start installation for AI coding agents.
 - [AGENTS.md](AGENTS.md): Universal agent operating rules for progressive retrieval, anti-slop discipline, motion physics, and visual QA.
-- [SOURCES.md](SOURCES.md): Complete archive and attribution of all 15 curated X (Twitter) source posts.
+- [SOURCES.md](SOURCES.md): Complete archive and attribution of all 16 curated X (Twitter) source posts.
 
 ## Modular AI Skills
 - [skills/ui-design-system/SKILL.md](skills/ui-design-system/SKILL.md): Select from 6 official design systems or 300+ brand systems, generate `DESIGN.md`, enforce Design Tokens, and run visual QA.
@@ -19,6 +19,7 @@
 - [docs/04-component-and-library-stack.md](docs/04-component-and-library-stack.md): Categorized directory of 35+ open-source UI libraries, AI aesthetic skills, production edge-case libraries, copy-prompt workbenches, and QA tools.
 - [docs/05-anti-slop-and-qa-checklist.md](docs/05-anti-slop-and-qa-checklist.md): Pre-ship visual anti-slop, motion anti-slop, production edge-case, accessibility, and browser screenshot QA checklist.
 - [docs/06-agent-motion-studio-and-assets.md](docs/06-agent-motion-studio-and-assets.md): 20-repo AI Agent Motion Studio pipeline (Codex plugins, GSAP, LottieFiles skill, Three.js, Remotion, HyperFrames, Whisper, FFmpeg) + 10 curated design/motion asset sites (affectUI, Component Gallery, Lummi, Jitter, Refs.video MCP).
+- [docs/07-spatial-hierarchy-and-liquid-glass.md](docs/07-spatial-hierarchy-and-liquid-glass.md): Deep architectural analysis of the "component-good, page-slop" paradox, 3-plane spatial hierarchy (flat Swiss-style content vs. interactive glass affordance vs. smoked-glass overlay), superellipse curvature, Three-Phase Liquid Morph protocol, and Duoasa/Liquid-Glass-Design-Spec.
 
 ## Templates, Prompts & Data
 - [templates/DESIGN.template.md](templates/DESIGN.template.md): Ready-to-use `DESIGN.md` blueprint with color, typography, spacing, concentric radius, elevation, and spring physics tokens.
@@ -26,4 +27,5 @@
 - [prompts/setup-ui-studio-stack.md](prompts/setup-ui-studio-stack.md): Prompt to equip an AI agent with a full open-source UI/UX studio stack.
 - [prompts/refactor-with-reference.md](prompts/refactor-with-reference.md): Prompt to upgrade an existing page using a reference component or screenshot without breaking business logic.
 - [prompts/animate-like-motion-designer.md](prompts/animate-like-motion-designer.md): Prompt for physics-based, deterministic interactive UI widgets.
+- [prompts/de-slop-with-spatial-rules.md](prompts/de-slop-with-spatial-rules.md): Positive physical-spatial instructions to eliminate "box-soup" and "glass-on-glass" AI slop without vague negative prompting.
 - [registry/catalog.json](registry/catalog.json): Machine-readable JSON catalog of all design systems, skills, libraries, workbenches, and motion terms.

@@ -1,6 +1,6 @@
 {
   "name": "ai-ui-motion-kit",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Machine-readable registry of design systems, AI UI/motion skills, open-source component libraries, production edge-case utilities, workbenches, and UI motion terminology.",
   "design_systems": [
     { "name": "Apple Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/", "best_for": ["personal-site", "consumer-app", "mobile-first"] },
@@ -9,14 +9,16 @@
     { "name": "IBM Carbon Design System", "url": "https://carbondesignsystem.com/", "best_for": ["enterprise", "data-dense", "saas-dashboard"] },
     { "name": "Atlassian Design System", "url": "https://atlassian.design/", "best_for": ["complex-apps", "team-collaboration", "multi-page"] },
     { "name": "Ant Design", "url": "https://ant.design/", "best_for": ["admin-panel", "saas-dashboard", "24-col-grid"] },
-    { "name": "Stringers 300+ Brand Design Gallery", "url": "https://stringers.io/brands/", "repo": "https://github.com/komako-workshop/stringers", "best_for": ["brand-aesthetics", "design-md", "color-typography"] }
+    { "name": "Stringers 300+ Brand Design Gallery", "url": "https://stringers.io/brands/", "repo": "https://github.com/komako-workshop/stringers", "best_for": ["brand-aesthetics", "design-md", "color-typography"] },
+    { "name": "Liquid Glass Design Spec (QuotaView)", "url": "https://github.com/Duoasa/Liquid-Glass-Design-Spec", "best_for": ["macos-26", "liquid-glass", "spatial-hierarchy", "converged-tokens"] }
   ],
   "ai_skills": [
     { "name": "UI UX Pro Max", "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill", "focus": "Industry-specific color, typography, and layout design system generation" },
     { "name": "Taste Skill", "url": "https://github.com/Leonxlnx/taste-skill", "focus": "Anti-template editorial typography, layout, and visual taste constraints" },
     { "name": "Impeccable", "url": "https://github.com/pbakaus/impeccable", "focus": "62 built-in UI quality audit rules for self-review and polish" },
     { "name": "Emil Kowalski Skills", "url": "https://github.com/emilkowalski/skills", "focus": "Micro-interaction curves, timing, and tactile UI engineering craft" },
-    { "name": "D3 Motion & Grid Bento Skills", "url": "https://heyyashd-skills.pages.dev", "focus": "Physics-based spring UI motion, interactive widgets, and deterministic 60/120fps renderAt(t) export" }
+    { "name": "D3 Motion & Grid Bento Skills", "url": "https://heyyashd-skills.pages.dev", "focus": "Physics-based spring UI motion, interactive widgets, and deterministic 60/120fps renderAt(t) export" },
+    { "name": "Liquid Glass Design Spec Skill", "url": "https://github.com/Duoasa/Liquid-Glass-Design-Spec/tree/main/skills/liquid-glass-design-spec", "focus": "Native macOS Liquid Glass constraints, concentric superellipse geometry, no glass-on-glass, and three-phase morph" }
   ],
   "foundation_libraries": [
     { "name": "shadcn/ui", "url": "https://github.com/shadcn-ui/ui", "tags": ["components", "react", "copy-paste"] },
@@ -116,6 +118,7 @@
     "Scroll-Linked Parallax / Scrub",
     "Crossfade State Swap",
     "Skeleton Shimmer",
-    "Spring Tactile Press"
+    "Spring Tactile Press",
+    "Three-Phase Liquid Morph (Hide -> Morph -> Reveal)"
   ]
 }

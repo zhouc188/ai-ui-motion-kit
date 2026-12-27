@@ -38,11 +38,14 @@ Before writing or editing UI components:
    - **Concentric Geometry**: Inner element border radius MUST follow `R_inner = max(0, R_outer - padding)`.
    - **Responsive Breakpoints**: Explicit mobile, tablet, and desktop adaptation rules.
 
-## Step 3: Strict Anti-Slop Rules
+## Step 3: Strict Anti-Slop & Spatial Hierarchy Rules
 
-- Replace decorative emojis in UI chrome with consistent vector icons (`Lucide`).
-- Avoid unrequested neon/purple gradients, glowing borders on every card, and nested rounded-box soup.
-- Keep business logic intact when redesigning existing screens; focus edits on typography hierarchy, spacing, color discipline, and alignment.
+- **Flatten Content First (No Box-Soup / Glass-on-Glass)**: Put same-level read-only information (metrics, text, charts) on ONE flat print-like plane. Remove unnecessary nested card backgrounds, double borders, and heavy shadows. Group data using relative whitespace ratios (e.g., `8px` intra-item -> `18px` intra-group -> `32px` inter-section) and typography hierarchy; use at most a single `0.5px` hairline divider in dense views.
+- **Containers & Glass = Affordance**: Reserve elevated surfaces or Liquid Glass strictly for **interactive controls** (navigation pills, buttons, clickable/draggable cards, shells). Never wrap static read-only blocks in stacked glass.
+- **Optical Compensation on Transparent Overlays**: When floating UI sits over complex unpredictable backgrounds, use a subtle **smoked-glass dark scrim** instead of muddy opaque blur, and increase optical weight (bolder font weight + **filled/solid icons** instead of thin stroked icons).
+- **Continuous Curvature & Token Convergence**: Prefer continuous corners (superellipse / `style: .continuous` on Apple platforms) with strict concentricity (`R_inner = max(0, R_outer - padding)`). Converge near-duplicate token values (e.g., fixed control heights like `20 / 28 / 36 / 44pt`) and provide explicit fallbacks for `reduceTransparency`, `increaseContrast`, and CJK/multilingual overflow.
+- **Icon & Color Hygiene**: Replace decorative emojis in UI chrome with consistent vector icons (`Lucide` / `Hugeicons`). Avoid unrequested neon/purple gradients.
+- Keep business logic intact when redesigning existing screens; focus edits on spatial hierarchy, typography, spacing, color discipline, and alignment.
 
 ## Step 4: Mandatory Visual Verification
 
