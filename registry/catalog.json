@@ -1,6 +1,6 @@
 {
   "name": "ai-ui-motion-kit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Machine-readable registry of design systems, AI UI/motion skills, open-source component libraries, production edge-case utilities, workbenches, and UI motion terminology.",
   "design_systems": [
     { "name": "Apple Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/", "best_for": ["personal-site", "consumer-app", "mobile-first"] },
@@ -69,6 +69,40 @@
     { "name": "Storybook", "url": "https://github.com/storybookjs/storybook", "focus": "Isolated component state preview" },
     { "name": "axe-core", "url": "https://github.com/dequelabs/axe-core", "focus": "Automated WCAG accessibility and contrast audit" },
     { "name": "Playwright", "url": "https://github.com/microsoft/playwright", "focus": "Real-browser interaction testing and visual screenshot QA" }
+  ],
+  "motion_studio_stack": [
+    { "name": "Codex CLI", "url": "https://github.com/openai/codex", "stage": "orchestration" },
+    { "name": "Codex Plugins", "url": "https://github.com/openai/plugins", "stage": "orchestration", "focus": "65+ plugins marketplace for motion stack" },
+    { "name": "$imagegen", "url": "https://github.com/openai/skills/tree/main/.system/imagegen", "stage": "assets", "focus": "Frames, textures, sprites, and transparent cutouts" },
+    { "name": "$hatch-pet", "url": "https://github.com/openai/skills/tree/main/.curated/hatch-pet", "stage": "assets", "focus": "Character art to 8x9 animated spritesheet" },
+    { "name": "Remotion for Codex", "url": "https://github.com/openai/plugins/tree/main/plugins/remotion", "stage": "video", "focus": "12 Remotion skills: create, captions, studio, render" },
+    { "name": "HyperFrames", "url": "https://github.com/openai/plugins/tree/main/plugins/hyperframes", "stage": "video", "focus": "HTML-to-video with GSAP, captions, and audio-reactive motion" },
+    { "name": "Sora Sample App", "url": "https://github.com/openai/openai-sora-sample-app", "stage": "video", "focus": "Generate and remix clips on Sora Video API" },
+    { "name": "Game Studio", "url": "https://github.com/openai/plugins/tree/main/plugins/game-studio", "stage": "3d", "focus": "Three.js, R3F, and Rapier physics scenes with playtesting" },
+    { "name": "Shap-E", "url": "https://github.com/openai/shap-e", "stage": "3d", "focus": "Generate 3D objects from text or image" },
+    { "name": "three.js", "url": "https://github.com/mrdoob/three.js", "stage": "3d", "focus": "3D scenes, lighting, and camera moves in the browser" },
+    { "name": "Figma Motion", "url": "https://github.com/openai/plugins/tree/main/plugins/figma", "stage": "motion", "focus": "figma-implement-motion: Figma animation to production code" },
+    { "name": "LottieFiles motion-design-skill", "url": "https://github.com/LottieFiles/motion-design-skill", "stage": "motion", "focus": "Timing, easing, and choreography taught to AI agents" },
+    { "name": "GSAP", "url": "https://github.com/greensock/GSAP", "stage": "motion", "focus": "Industry-standard animation timelines (free)" },
+    { "name": "Motion", "url": "https://github.com/motiondivision/motion", "stage": "motion", "focus": "Springs and gestures for React and JS" },
+    { "name": "$speech", "url": "https://github.com/openai/skills/tree/main/.curated/speech", "stage": "sound", "focus": "Voiceover synthesis with built-in voices" },
+    { "name": "openai.fm", "url": "https://github.com/openai/openai-fm", "stage": "sound", "focus": "Speech API voice & delivery direction reference" },
+    { "name": "Whisper", "url": "https://github.com/openai/whisper", "stage": "sound", "focus": "Transcripts and word-level timings for captions" },
+    { "name": "Apps SDK Examples", "url": "https://github.com/openai/openai-apps-sdk-examples", "stage": "ship", "focus": "Ship studio workflows inside ChatGPT as an app" },
+    { "name": "Remotion", "url": "https://github.com/remotion-dev/remotion", "stage": "ship", "focus": "Programmatic React video rendering" },
+    { "name": "FFmpeg", "url": "https://github.com/FFmpeg/FFmpeg", "stage": "ship", "focus": "Video/audio encoding and delivery" }
+  ],
+  "design_asset_sites": [
+    { "name": "affectUI", "url": "https://affectui.com", "category": "ai-agent-ui", "focus": "Single-file React components for AI products and agentic workflows" },
+    { "name": "Component Gallery", "url": "https://component.gallery", "category": "design-systems", "focus": "Cross-design-system UI component reference gallery" },
+    { "name": "Hugeicons", "url": "https://hugeicons.com", "category": "icons", "focus": "Modern vector icon library" },
+    { "name": "Lummi", "url": "https://lummi.ai", "category": "visuals", "focus": "High-aesthetic free AI stock photography" },
+    { "name": "Backgrounds Supply", "url": "https://backgrounds.supply/freebies", "category": "visuals", "focus": "Free high-craft web backgrounds and textures" },
+    { "name": "Jitter", "url": "https://jitter.video", "category": "motion-video", "focus": "Fast web-based UI motion design and video export" },
+    { "name": "RecordMee", "url": "https://recordmee.com", "category": "demo-video", "focus": "Product screen recording and demo video creation" },
+    { "name": "3D RecordMee", "url": "https://3d.recordmee.com", "category": "demo-video", "focus": "3D perspective product demo recording" },
+    { "name": "Refs.video", "url": "https://refs.video", "category": "motion-video", "focus": "Shot-by-shot launch video reference library with MCP server (refs.video/mcp)" },
+    { "name": "Lounchpad", "url": "https://lounchpad.com", "category": "inspiration", "focus": "Product launch page design inspiration" }
   ],
   "motion_vocabulary": [
     "Gooey Effect",

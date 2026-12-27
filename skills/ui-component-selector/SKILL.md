@@ -10,12 +10,18 @@ description: Choose mature open-source UI components, motion libraries, aestheti
 ## 1. Foundation & Base UI
 - **Component Primitives (Copy-paste source)**: `shadcn/ui` (`github.com/shadcn-ui/ui`) + `Radix UI` (`github.com/radix-ui/primitives`)
 - **Styling & Layout**: `Tailwind CSS` (`github.com/tailwindlabs/tailwindcss`)
-- **Icons**: `Lucide` (`github.com/lucide-icons/lucide`) — never use raw emojis as UI icons
+- **Icons**: `Lucide` (`github.com/lucide-icons/lucide`) or `Hugeicons` (`https://hugeicons.com`) — never use raw emojis as UI icons
+- **High-Taste Stock Photos & Backgrounds**: `Lummi` (`https://lummi.ai`), `Backgrounds Supply` (`https://backgrounds.supply/freebies`)
+- **Design System Cross-Reference**: `Component Gallery` (`https://component.gallery`)
+- **AI / Agent Workflow UI Components**: `affectUI` (`https://affectui.com`) — single-file `.tsx` components for tool calls, traces, approvals, and run steps
 - **Self-Hosted Open Fonts**: `Fontsource` (`github.com/fontsource/fontsource`)
 - **Open-Source Prototyping**: `Penpot` (`github.com/penpot/penpot`)
 
 ## 2. High-Impact Motion & Visual Libraries
 - **Core Web Physics & Layout Animation**: `Motion` (`github.com/motiondivision/motion`)
+- **Complex Timelines**: `GSAP` (`github.com/greensock/GSAP`)
+- **3D Web Scenes**: `three.js` (`github.com/mrdoob/three.js`)
+- **Code-to-Video & Launch Demos**: `Remotion` (`github.com/remotion-dev/remotion`), `Jitter` (`https://jitter.video`), `RecordMee` (`https://recordmee.com` / `https://3d.recordmee.com`), `Refs.video` (`https://refs.video`)
 - **SaaS / AI Landing Page & Hero**: `Magic UI` (`https://magicui.design`), `Aceternity UI` (`https://ui.aceternity.com`)
 - **High-Impact Visual Effects (Liquid, Particles, 3D)**: `React Bits` (`https://reactbits.dev`)
 - **Micro-Interaction Primitives**: `Motion Primitives` (`https://motion-primitives.com`)

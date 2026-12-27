@@ -48,6 +48,14 @@ When the user describes an effect casually, map it to its precise engineering pa
 - “列表依次优雅滑入” -> **Staggered Cascade (交错级联入场)** (`staggerChildren: 0.04–0.06s`)
 - “鼠标移动时卡片边框跟着发光” -> **Spotlight Border (聚光灯边框)** (radial-gradient tracking pointer)
 
+## Core Motion Tooling & Escalation Path
+
+- **UI Springs & Gestures**: `Motion` (`github.com/motiondivision/motion`)
+- **Complex Timelines & Scroll Choreography**: `GSAP` (`github.com/greensock/GSAP`)
+- **Agent Motion Knowledge**: `LottieFiles/motion-design-skill` (`github.com/LottieFiles/motion-design-skill`), `figma-implement-motion` (`openai/plugins/plugins/figma`)
+- **3D & Spatial Motion**: `three.js` (`mrdoob/three.js`), R3F + Rapier (`openai/plugins/plugins/game-studio`)
+- **Video / Product Launch Demo Pipeline**: `Remotion` (`remotion-dev/remotion`), `HyperFrames` (HTML -> video with GSAP & audio-reactive captions), `Whisper` (word timings), `FFmpeg` (final encode), `refs.video/mcp` (shot-by-shot launch video references)
+
 ## Accessibility & Performance Guardrails
 
 - Animate GPU-composited properties (`transform`, `opacity`, `clip-path`) rather than layout-thrashing properties (`top`, `left`, `width`, `height`).

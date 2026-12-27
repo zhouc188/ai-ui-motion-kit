@@ -1,6 +1,6 @@
 # Curated Sources Archive
 
-本项目的所有知识体系、技能规则、开源清单与实战提示词均系统整理并提炼自以下 13 条社区分享（X / Twitter）：
+本项目的所有知识体系、技能规则、开源清单与实战提示词均系统整理并提炼自以下 15 条社区分享（X / Twitter）：
 
 | # | 作者 | 原始链接 | 核心主题 | 沉淀位置 |
 | :-: | :--- | :--- | :--- | :--- |
@@ -17,3 +17,5 @@
 | 11 | `@Leviwoyun` | https://x.com/Leviwoyun/status/2136088233465561484 | 免费组件库 `https://mose.lol/`：96 个精选组件，支持直接点击【复制 AI 提示词】带走 | `docs/04-component-and-library-stack.md`, `registry/catalog.json` |
 | 12 | `@stringers_cn` | https://x.com/stringers_cn/status/2130279151684952288 | 300 家知名品牌设计语言画廊（`https://stringers.io/brands/`，开源仓库 `komako-workshop/stringers`）：色板比例 + 字体规则 + 实装图 + 可直接复制给 AI 的风格指令 | `docs/01-design-systems.md`, `docs/04-component-and-library-stack.md` |
 | 13 | `@halfxai` | https://x.com/halfxai/status/2136747251951350206 | 去廉价 AI 味的 6 个高颜值前端动效组件库（Magic UI、React Bits、Aceternity UI、Motion Primitives、Animate UI、Cult UI）+ 参考组件重构 Prompt | `docs/04-component-and-library-stack.md`, `prompts/refactor-with-reference.md` |
+| 14 | `@stopslopai` | https://x.com/stopslopai/status/2136758397701636555 | 视频清单《Your agent can be a motion studio. It just needs these 20 repos》：覆盖 Codex Plugins、`$imagegen`/`$hatch-pet`、Remotion、HyperFrames、Sora、Game Studio (R3F+Rapier)、Shap-E、Three.js、Figma Motion、`LottieFiles/motion-design-skill`、GSAP、Motion、`$speech`/openai.fm/Whisper、Apps SDK 与 FFmpeg | `docs/06-agent-motion-studio-and-assets.md`, `skills/ui-motion-designer/SKILL.md`, `registry/catalog.json` |
+| 15 | `@Huahuazo` | https://x.com/Huahuazo/status/2136664044920774854 | 设计师值得收藏的设计与动效网站清单：RecordMee / 3D RecordMee、Lounchpad、affectUI、Hugeicons、Jitter、Lummi、Backgrounds Supply、Component Gallery、Refs.video（含 MCP） | `docs/06-agent-motion-studio-and-assets.md`, `skills/ui-component-selector/SKILL.md`, `registry/catalog.json` |
