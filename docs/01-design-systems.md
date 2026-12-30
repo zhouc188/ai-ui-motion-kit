@@ -45,3 +45,19 @@
    - 响应式断点规则
 3. **强制约束**：后续每次新建或修改页面前，先读取 `DESIGN.md`，严禁随意写死魔数（如 `13px`、`19px` 圆角或未定义的颜色）。
 4. **真机截图闭环**：页面改动后在真实浏览器中渲染并截图检查桌面端与移动端的对齐、留白与层级，发现问题自动修正。
+
+---
+
+## 四、品牌参考不等于项目规范：先检查 Token，再导出
+
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md/tree/990a5dcc995de6690a4af28ad65c2cad0b2eb475)（MIT）适合比较不同品牌的设计文档写法。把它当参考资料，不要直接覆盖已确定的项目 `DESIGN.md`；品牌标识、专有字体及图像的使用权限仍需单独核对。先提取可迁移的原则，再按本项目的语义、间距、颜色和交互状态落地。
+- [Google DESIGN.md 0.4.0](https://github.com/google-labs-code/design.md/tree/0.4.0)（Apache-2.0）通过 YAML Token 与 Markdown 说明表达设计系统，并提供 lint、diff、export。当前仓库的纯 Markdown 模板并不自动符合其结构化格式；只在项目明确采用该格式时使用该校验流程，不为工具自动迁移现有规范。
+- 改动结构化 Token 时，先检查引用和差异，再导出；即使 export 成功，仍不能推定 lint 通过。已安装且批准的固定版本工具可分别运行 `designmd lint DESIGN.md`、`designmd diff DESIGN-before.md DESIGN.md`，阅读实际 findings 后才决定是否导出。不要借此自动拉取或执行新依赖。
+
+### 独立自查：颜色没变，引用仍可能失效
+
+在虚构测试文档中定义 `colors.action` 为 `#174563`，组件 `button-primary` 的 `backgroundColor` 引用 `{colors.action}`。只把颜色键改名为 `colors.brand`、保留原值且不修改引用。
+
+预期：diff 应报告颜色键删除与新增；lint 应标记旧引用无法解析。不应因为画面颜色看起来一致或 export 返回成功就通过。修复引用后重新 lint/diff，再用真正的页面核验按钮各状态、键盘焦点及对比度。此例只验证引用关系，不是完整的设计规范或无障碍验收。
+
+验证范围：已核对上游 0.4.0 README 中的 lint / diff / export 行为，并手工检查上述两版虚构键和引用；未安装或运行 CLI，也未在实际项目中迁移或测试。不同版本的格式及检查规则以对应版本文档为准。

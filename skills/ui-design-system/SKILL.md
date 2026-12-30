@@ -38,6 +38,8 @@ Before writing or editing UI components:
    - **Concentric Geometry**: Inner element border radius MUST follow `R_inner = max(0, R_outer - padding)`.
    - **Responsive Breakpoints**: Explicit mobile, tablet, and desktop adaptation rules.
 
+When using a community brand reference, keep the approved project tokens authoritative and map only the chosen principles. For projects that explicitly adopt Google's structured DESIGN.md format, validate token references and review the token diff before export; successful export does not prove lint passed. See [the reference-to-token check](../../docs/01-design-systems.md). Do not automatically install tooling or migrate a prose-only design file.
+
 ## Step 3: Strict Anti-Slop & Spatial Hierarchy Rules
 
 - **Flatten Content First (No Box-Soup / Glass-on-Glass)**: Put same-level read-only information (metrics, text, charts) on ONE flat print-like plane. Remove unnecessary nested card backgrounds, double borders, and heavy shadows. Group data using relative whitespace ratios (e.g., `8px` intra-item -> `18px` intra-group -> `32px` inter-section) and typography hierarchy; use at most a single `0.5px` hairline divider in dense views.

@@ -1,6 +1,6 @@
 # Curated Sources Archive
 
-本项目的所有知识体系、技能规则、开源清单与实战提示词均系统整理并提炼自以下 16 条社区分享（X / Twitter）：
+本项目最初的知识体系、技能规则、开源清单与实战提示词整理自以下 16 条社区分享（X / Twitter）；后续独立核查的公开项目及官方文档另列于下方：
 
 | # | 作者 | 原始链接 | 核心主题 | 沉淀位置 |
 | :-: | :--- | :--- | :--- | :--- |
@@ -20,3 +20,8 @@
 | 14 | `@stopslopai` | https://x.com/stopslopai/status/2136758397701636555 | 视频清单《Your agent can be a motion studio. It just needs these 20 repos》：覆盖 Codex Plugins、`$imagegen`/`$hatch-pet`、Remotion、HyperFrames、Sora、Game Studio (R3F+Rapier)、Shap-E、Three.js、Figma Motion、`LottieFiles/motion-design-skill`、GSAP、Motion、`$speech`/openai.fm/Whisper、Apps SDK 与 FFmpeg | `docs/06-agent-motion-studio-and-assets.md`, `skills/ui-motion-designer/SKILL.md`, `registry/catalog.json` |
 | 15 | `@Huahuazo` | https://x.com/Huahuazo/status/2136664044920774854 | 设计师值得收藏的设计与动效网站清单：RecordMee / 3D RecordMee、Lounchpad、affectUI、Hugeicons、Jitter、Lummi、Backgrounds Supply、Component Gallery、Refs.video（含 MCP） | `docs/06-agent-motion-studio-and-assets.md`, `skills/ui-component-selector/SKILL.md`, `registry/catalog.json` |
 | 16 | `@double_asa` (Douasa) | https://x.com/double_asa/status/2136793813272162596 | 长文深度剖析《如何用 AI 做出一套没有 AI 味的液态玻璃 UI？》+ 开源规范 `Duoasa/Liquid-Glass-Design-Spec`：揭示“局部精致、整体 AI 味”的空间根因，提出扁平内容层、玻璃即交互暗示、超椭圆连续曲率、茶色晕染衬底、三段式液态形变协议与收敛 Token 体系 | `docs/07-spatial-hierarchy-and-liquid-glass.md`, `prompts/de-slop-with-spatial-rules.md`, `skills/ui-design-system/SKILL.md`, `skills/ui-motion-designer/SKILL.md`, `docs/05-anti-slop-and-qa-checklist.md` |
+
+## 补充公开资料：设计参考与 Token 验证
+
+- [VoltAgent/awesome-design-md，固定版本](https://github.com/VoltAgent/awesome-design-md/tree/990a5dcc995de6690a4af28ad65c2cad0b2eb475)（MIT）：品牌参考文档的组织方式，不复制品牌资产。
+- [Google DESIGN.md 0.4.0 README](https://github.com/google-labs-code/design.md/blob/0.4.0/README.md)（Apache-2.0）：结构化 Token、lint、diff、export 的职责与返回值；对应原创自查：[设计参考与 Token 验证](docs/01-design-systems.md)。
