@@ -1,6 +1,6 @@
 # Curated Sources Archive
 
-本项目最初的知识体系、技能规则、开源清单与实战提示词整理自以下 16 条社区分享（X / Twitter）；后续独立核查的公开项目及官方文档另列于下方：
+本项目最初的知识体系、技能规则、开源清单与实战提示词整理自以下 17 条社区分享（X / Twitter）；后续独立核查的公开项目及官方文档另列于下方：
 
 | # | 作者 | 原始链接 | 核心主题 | 沉淀位置 |
 | :-: | :--- | :--- | :--- | :--- |
@@ -20,6 +20,7 @@
 | 14 | `@stopslopai` | https://x.com/stopslopai/status/2136758397701636555 | 视频清单《Your agent can be a motion studio. It just needs these 20 repos》：覆盖 Codex Plugins、`$imagegen`/`$hatch-pet`、Remotion、HyperFrames、Sora、Game Studio (R3F+Rapier)、Shap-E、Three.js、Figma Motion、`LottieFiles/motion-design-skill`、GSAP、Motion、`$speech`/openai.fm/Whisper、Apps SDK 与 FFmpeg | `docs/06-agent-motion-studio-and-assets.md`, `skills/ui-motion-designer/SKILL.md`, `registry/catalog.json` |
 | 15 | `@Huahuazo` | https://x.com/Huahuazo/status/2136664044920774854 | 设计师值得收藏的设计与动效网站清单：RecordMee / 3D RecordMee、Lounchpad、affectUI、Hugeicons、Jitter、Lummi、Backgrounds Supply、Component Gallery、Refs.video（含 MCP） | `docs/06-agent-motion-studio-and-assets.md`, `skills/ui-component-selector/SKILL.md`, `registry/catalog.json` |
 | 16 | `@double_asa` (Douasa) | https://x.com/double_asa/status/2136793813272162596 | 长文深度剖析《如何用 AI 做出一套没有 AI 味的液态玻璃 UI？》+ 开源规范 `Duoasa/Liquid-Glass-Design-Spec`：揭示“局部精致、整体 AI 味”的空间根因，提出扁平内容层、玻璃即交互暗示、超椭圆连续曲率、茶色晕染衬底、三段式液态形变协议与收敛 Token 体系 | `docs/07-spatial-hierarchy-and-liquid-glass.md`, `prompts/de-slop-with-spatial-rules.md`, `skills/ui-design-system/SKILL.md`, `skills/ui-motion-designer/SKILL.md`, `docs/05-anti-slop-and-qa-checklist.md` |
+| 17 | `@SeTi553191` (瑟提) | https://x.com/SeTi553191/status/2138551691159220443 | Antigravity 去紫蓝渐变 AI 味的 6 个前端美学核心仓库：补全 `paper-design/shaders`（零依赖 Canvas/GLSL 材质）、`greensock/gsap-skills`（GSAP 官方 AI 技能库）与 `gka/chroma.js`（感知均匀色彩推导），并与 `emilkowalski/skills`、`taste-skill`、`motion` 构成六边形美学闭环 | `docs/02-motion-design-principles.md`, `docs/04-component-and-library-stack.md`, `skills/ui-design-system/SKILL.md`, `skills/ui-motion-designer/SKILL.md`, `skills/ui-component-selector/SKILL.md`, `registry/catalog.json` |
 
 ## 补充公开资料：设计参考与 Token 验证
 

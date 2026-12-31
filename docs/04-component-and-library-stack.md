@@ -13,6 +13,7 @@
 | **Taste Skill** | https://github.com/Leonxlnx/taste-skill | 专治千篇一律的 AI 模板感，提升排版、选字与配图审美 |
 | **Impeccable** | https://github.com/pbakaus/impeccable | 内置 62 条界面质量检查规则，让 Agent 自我审美评审与精修 |
 | **Emil Kowalski Skills** | https://github.com/emilkowalski/skills | 前 Vercel / Linear 设计工程师总结，专攻微交互曲线、时长与手感 |
+| **GSAP Official Skills** | https://github.com/greensock/gsap-skills | GSAP 官方 AI 技能库（20.8k⭐）：教 Agent 正确编排电影级滚动转场、时间轴与 React `useGSAP()` 最佳实践 |
 | **D3 Motion & Grid Bento Skills** | https://heyyashd-skills.pages.dev | `@heyyashd` 出品的物理动效 Skill 与 18 个交互式 HTML 动效组件（支持 `d3motion.pro` 60/120fps 导出） |
 | **Stringers Brand Systems** | https://github.com/komako-workshop/stringers | 300+ 知名品牌设计语言 `DESIGN.md` 与色板字体画廊（https://stringers.io/brands/） |
 
@@ -27,6 +28,7 @@
 | **Radix UI** | https://github.com/radix-ui/primitives | 无样式底层交互原语，兜底弹窗、下拉菜单、焦点管理与键盘无障碍 |
 | **Lucide** | https://github.com/lucide-icons/lucide | 2000+ 线条干净统一的开源矢量图标，彻底告别廉价 Emoji 堆砌 |
 | **Fontsource** | https://github.com/fontsource/fontsource | 海量开源字体支持本地自托管，显著提升排版质感与加载速度 |
+| **Chroma.js** | https://github.com/gka/chroma.js | 零依赖色彩数学库：给一个品牌主色，通过 `Lab/LCH/OKLCH` 感知均匀插值与对比度校验自动推导整套高级配色，告别发灰发脏的 sRGB 瞎猜 |
 | **Penpot** | https://github.com/penpot/penpot | 开源免费原型设计工具，支持导出前端代码与 Design Tokens |
 
 ---
@@ -36,6 +38,7 @@
 | 名称 | 链接 | 最佳适用场景 |
 | :--- | :--- | :--- |
 | **Motion** | https://github.com/motiondivision/motion | Web 端主力物理动画引擎：弹簧物理、布局过渡、滚动驱动动画 |
+| **Paper Shaders** | https://github.com/paper-design/shaders | 零依赖 HTML Canvas/GLSL 着色器材质库（`@paper-design/shaders-react`）：纯代码生成液态金属、MeshGradient、DotOrbit 等高级材质（仅限主视觉焦点区克制使用，低速运行并兼容 `prefers-reduced-motion`） |
 | **Magic UI** | https://magicui.design （https://github.com/magicuidesign/magicui） | AI 官网 / SaaS 落地页首屏：动态数字、光效边框、滚动演示 |
 | **React Bits** | https://reactbits.dev | 视觉冲击力拉满：液态金属、粒子背景、3D 交互卡片 |
 | **Aceternity UI** | https://ui.aceternity.com | 强科技感产品主页与展示区，专治普通页面太素 |

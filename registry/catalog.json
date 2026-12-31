@@ -1,6 +1,6 @@
 {
   "name": "ai-ui-motion-kit",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Machine-readable registry of design systems, AI UI/motion skills, open-source component libraries, production edge-case utilities, workbenches, and UI motion terminology.",
   "design_systems": [
     { "name": "Apple Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/", "best_for": ["personal-site", "consumer-app", "mobile-first"] },
@@ -17,6 +17,7 @@
     { "name": "Taste Skill", "url": "https://github.com/Leonxlnx/taste-skill", "focus": "Anti-template editorial typography, layout, and visual taste constraints" },
     { "name": "Impeccable", "url": "https://github.com/pbakaus/impeccable", "focus": "62 built-in UI quality audit rules for self-review and polish" },
     { "name": "Emil Kowalski Skills", "url": "https://github.com/emilkowalski/skills", "focus": "Micro-interaction curves, timing, and tactile UI engineering craft" },
+    { "name": "GSAP Official Skills", "url": "https://github.com/greensock/gsap-skills", "focus": "Official AI skills for GSAP timelines, ScrollTrigger choreography, and React useGSAP() best practices" },
     { "name": "D3 Motion & Grid Bento Skills", "url": "https://heyyashd-skills.pages.dev", "focus": "Physics-based spring UI motion, interactive widgets, and deterministic 60/120fps renderAt(t) export" },
     { "name": "Liquid Glass Design Spec Skill", "url": "https://github.com/Duoasa/Liquid-Glass-Design-Spec/tree/main/skills/liquid-glass-design-spec", "focus": "Native macOS Liquid Glass constraints, concentric superellipse geometry, no glass-on-glass, and three-phase morph" }
   ],
@@ -26,10 +27,12 @@
     { "name": "Radix UI", "url": "https://github.com/radix-ui/primitives", "tags": ["primitives", "a11y", "headless"] },
     { "name": "Lucide", "url": "https://github.com/lucide-icons/lucide", "tags": ["icons", "svg", "anti-emoji"] },
     { "name": "Fontsource", "url": "https://github.com/fontsource/fontsource", "tags": ["fonts", "typography", "self-hosted"] },
+    { "name": "Chroma.js", "url": "https://github.com/gka/chroma.js", "tags": ["color-scales", "oklch", "lab", "contrast", "zero-dependency"] },
     { "name": "Penpot", "url": "https://github.com/penpot/penpot", "tags": ["prototyping", "design-tokens", "open-source"] }
   ],
   "motion_and_visual_libraries": [
     { "name": "Motion", "url": "https://github.com/motiondivision/motion", "tags": ["springs", "layout-animation", "scroll"] },
+    { "name": "Paper Shaders", "url": "https://github.com/paper-design/shaders", "tags": ["glsl", "canvas-shaders", "liquid-metal", "mesh-gradient", "zero-dependency"] },
     { "name": "Magic UI", "url": "https://magicui.design", "repo": "https://github.com/magicuidesign/magicui", "tags": ["landing-page", "saas", "hero"] },
     { "name": "React Bits", "url": "https://reactbits.dev", "tags": ["visual-impact", "particles", "3d-cards", "liquid"] },
     { "name": "Aceternity UI", "url": "https://ui.aceternity.com", "tags": ["tech-hero", "glow", "showcase"] },

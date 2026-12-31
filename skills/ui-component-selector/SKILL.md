@@ -15,11 +15,13 @@ description: Choose mature open-source UI components, motion libraries, aestheti
 - **Design System Cross-Reference**: `Component Gallery` (`https://component.gallery`)
 - **AI / Agent Workflow UI Components**: `affectUI` (`https://affectui.com`) — single-file `.tsx` components for tool calls, traces, approvals, and run steps
 - **Self-Hosted Open Fonts**: `Fontsource` (`github.com/fontsource/fontsource`)
+- **Algorithmic Perceptual Color Scales**: `Chroma.js` (`github.com/gka/chroma.js`) — derive harmonious `OKLCH`/`Lab` palettes and verify WCAG contrast from a single brand color
 - **Open-Source Prototyping**: `Penpot` (`github.com/penpot/penpot`)
 
 ## 2. High-Impact Motion & Visual Libraries
 - **Core Web Physics & Layout Animation**: `Motion` (`github.com/motiondivision/motion`)
-- **Complex Timelines**: `GSAP` (`github.com/greensock/GSAP`)
+- **Complex Timelines**: `GSAP` (`github.com/greensock/GSAP`) + `greensock/gsap-skills`
+- **Zero-Dependency Canvas Shaders**: `Paper Shaders` (`github.com/paper-design/shaders`) — liquid metal, mesh gradients, and procedural textures without heavy video assets
 - **3D Web Scenes**: `three.js` (`github.com/mrdoob/three.js`)
 - **Code-to-Video & Launch Demos**: `Remotion` (`github.com/remotion-dev/remotion`), `Jitter` (`https://jitter.video`), `RecordMee` (`https://recordmee.com` / `https://3d.recordmee.com`), `Refs.video` (`https://refs.video`)
 - **SaaS / AI Landing Page & Hero**: `Magic UI` (`https://magicui.design`), `Aceternity UI` (`https://ui.aceternity.com`)

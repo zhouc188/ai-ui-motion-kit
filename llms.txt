@@ -5,7 +5,7 @@
 ## Entry & Protocol
 - [README.md](README.md): Project overview, structure, and quick-start installation for AI coding agents.
 - [AGENTS.md](AGENTS.md): Universal agent operating rules for progressive retrieval, anti-slop discipline, motion physics, and visual QA.
-- [SOURCES.md](SOURCES.md): Complete archive and attribution of all 16 curated X (Twitter) source posts.
+- [SOURCES.md](SOURCES.md): Complete archive and attribution of all 17 curated X (Twitter) source posts.
 
 ## Modular AI Skills
 - [skills/ui-design-system/SKILL.md](skills/ui-design-system/SKILL.md): Select from 6 official design systems or 300+ brand systems, generate `DESIGN.md`, enforce Design Tokens, and run visual QA.

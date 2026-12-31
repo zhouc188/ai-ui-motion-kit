@@ -9,7 +9,7 @@
 
 现在的 AI 写前端代码已经非常快，但成品质量的天花板取决于 **设计规范（Design System）**、**动效物理规律（Motion Physics）** 和 **成熟组件复用（Don't Reinvent the Wheel）**。
 
-本项目将社区精选的 **16 篇高价值 UI/动效实战资料** 系统化沉淀为 AI 可秒级检索、直接加载执行的 GitHub 知识仓库，包含：
+本项目将社区精选的 **17 篇高价值 UI/动效实战资料** 系统化沉淀为 AI 可秒级检索、直接加载执行的 GitHub 知识仓库，包含：
 
 - **🤖 3 个即插即用的 AI Skills**（`skills/`）：可直接挂载到 Antigravity / Claude Code / Codex。
 - **📚 7 篇结构化核心文档**（`docs/`）：覆盖大厂设计系统、动效物理法则、动效术语词典、35+ 开源轮子矩阵、Anti-Slop 验收清单、Agent 动效工作室 20 仓库全链路，以及空间层级与液态玻璃（Liquid Glass）深度工程分析。
@@ -25,7 +25,7 @@ ai-ui-motion-kit/
 ├── README.md                              # 项目总览与快速上手
 ├── AGENTS.md                              # 通用 AI Agent 行为准则（开箱即用）
 ├── llms.txt                               # LLM / Agent 轻量级全文索引
-├── SOURCES.md                             # 16 篇原始 X (Twitter) 资料来源归档
+├── SOURCES.md                             # 17 篇原始 X (Twitter) 资料来源归档
 ├── skills/                                # 可直接安装给 AI 的标准 Skill 包
 │   ├── ui-design-system/SKILL.md          # 设计体系选型、DESIGN.md 与 Token 约束
 │   ├── ui-motion-designer/SKILL.md        # 物理弹簧动效、几何约束与确定性渲染
@@ -90,7 +90,7 @@ cp -r skills/* ~/.agents/skills/
 
 ## 资料来源与致谢
 
-本项目系统整理并二次提炼自 16 篇社区创作者在 X (Twitter) 分享的实战经验与开源清单，完整出处见 [SOURCES.md](SOURCES.md)。
+本项目系统整理并二次提炼自 17 篇社区创作者在 X (Twitter) 分享的实战经验与开源清单，完整出处见 [SOURCES.md](SOURCES.md)。
 
 ## License
 

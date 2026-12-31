@@ -57,3 +57,16 @@
 对于需要录屏、做产品 Demo 或通过 `d3motion.pro` 导出 60/120fps 视频的动画：
 - 暴露统一的确定性渲染钩子：`window.d3Motion.renderAt(t)`。
 - **验收测试**：直接跳到 `t = 3.2s`，再瞬间跳回 `t = 0.4s`。如果两帧不能每次都渲染出像素级一致的结果，说明你的动画依赖了定时器而非纯数学时间函数，导出时必然卡顿。
+
+---
+
+## 四、双引擎选型决策：`Motion` vs. `GSAP`
+
+很多 AI 在写复杂页面时会混用或选错动画引擎。按**驱动模式**严格分工：
+
+| 维度 | `Motion` (`motiondivision/motion`) | `GSAP` (`greensock/GSAP` + `greensock/gsap-skills`) |
+| :--- | :--- | :--- |
+| **核心驱动** | **状态与物理驱动**（React 状态变化、手势、弹簧） | **时间轴与滚动驱动**（多段精准编排、电影级叙事） |
+| **最擅长场景** | 按钮按压回弹、弹窗/抽屉过渡、`layoutId` 共享元素形变、拖拽手势 | 官网长页 `ScrollTrigger` 钉住/视差转场、复杂多轨时间轴、SVG 路径编排 |
+| **配套 AI Skill** | `emilkowalski/skills`（微交互曲线与手感） | `greensock/gsap-skills`（官方防踩坑规范，如 React 下强制使用 `useGSAP()` 避免泄漏） |
+| **工程铁律** | 组件内交互默认选 Motion，不手写复杂关键帧 | 涉及多段滚动叙事/时间轴同步时切换 GSAP，并加载官方 `gsap-skills` |

@@ -56,8 +56,9 @@ When the user describes an effect casually, map it to its precise engineering pa
 
 ## Core Motion Tooling & Escalation Path
 
-- **UI Springs & Gestures**: `Motion` (`github.com/motiondivision/motion`)
-- **Complex Timelines & Scroll Choreography**: `GSAP` (`github.com/greensock/GSAP`)
+- **State-Driven UI Springs & Gestures**: `Motion` (`github.com/motiondivision/motion`) + `emilkowalski/skills` — default for React buttons, drawers, `layoutId` morphs, and interruptible gestures.
+- **Cinematic Timelines & Scroll Choreography**: `GSAP` (`github.com/greensock/GSAP`) + **`greensock/gsap-skills`** (official GSAP AI skill repo; always use `useGSAP()` cleanup in React to avoid `ScrollTrigger` leaks).
+- **Procedural Shader Materials**: `Paper Shaders` (`github.com/paper-design/shaders`) — zero-dependency canvas shaders (`MeshGradient`, liquid metal, `DotOrbit`) for restrained hero surfaces (`speed={0}` when `prefers-reduced-motion`).
 - **Agent Motion Knowledge**: `LottieFiles/motion-design-skill` (`github.com/LottieFiles/motion-design-skill`), `figma-implement-motion` (`openai/plugins/plugins/figma`)
 - **3D & Spatial Motion**: `three.js` (`mrdoob/three.js`), R3F + Rapier (`openai/plugins/plugins/game-studio`)
 - **Video / Product Launch Demo Pipeline**: `Remotion` (`remotion-dev/remotion`), `HyperFrames` (HTML -> video with GSAP & audio-reactive captions), `Whisper` (word timings), `FFmpeg` (final encode), `refs.video/mcp` (shot-by-shot launch video references)

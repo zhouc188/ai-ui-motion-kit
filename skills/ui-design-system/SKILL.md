@@ -34,7 +34,8 @@ Before writing or editing UI components:
    - **Grid & Layout**: Column count (12 or 24), max container width, gutter sizes.
    - **Spacing Scale**: Strict 4px/8px progression (e.g., `4, 8, 12, 16, 24, 32, 48, 64`). Never invent arbitrary pixel gaps.
    - **Typography Hierarchy**: Display, H1–H3, Body, Caption, Monospace/Tabular numbers (`font-variant-numeric: tabular-nums`).
-   - **Color System**: Neutral studio surfaces (zero muddy blue-tint slop), semantic text hierarchy, and **one hero accent** unless brand specs dictate otherwise.
+   - **Color System**: Neutral studio surfaces (zero muddy blue-tint slop), semantic text hierarchy, and **one hero accent** unless brand specs dictate otherwise. When deriving a full palette from one custom brand color, compute scales in perceptual color spaces (`OKLCH` / `Lab` / `LCH`, e.g., via `chroma.js`) instead of raw sRGB interpolation, and assert WCAG contrast (`>= 4.5:1` body text).
+   - **Atmospheric Materials (Optional)**: If a hero surface needs organic texture or liquid-metal depth, prefer lightweight zero-dependency canvas shaders (`@paper-design/shaders`) over cheap CSS purple gradients or heavy video loops—strictly limited to one focal canvas, slow speed (`0.15–0.25`), and `speed={0}` under `prefers-reduced-motion`.
    - **Concentric Geometry**: Inner element border radius MUST follow `R_inner = max(0, R_outer - padding)`.
    - **Responsive Breakpoints**: Explicit mobile, tablet, and desktop adaptation rules.
 
